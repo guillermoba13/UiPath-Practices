@@ -1,0 +1,6 @@
+{
+  "Name": "FIN001_InvoiceRegistration_REF",
+  "ProjectType": "Process",
+  "Description": "enter data in web site, if has errorthe system the bot retried, if has error to data the bot break",
+  "MainFile": "Main.xaml"
+}
